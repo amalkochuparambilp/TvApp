@@ -1,0 +1,6 @@
+{
+  "name": "DevZoft TV",
+  "description": "Pro-level global live IPTV player powered by IPTV-ORG M3U playlists. Crafted by DevZoft (Developer: Amal K P).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
